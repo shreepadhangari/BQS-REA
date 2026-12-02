@@ -1,0 +1,11 @@
+* Texas Instruments Data Flash File
+* Device Number: 0x7695
+* Firmware Version: 0.36
+* Build Number: 0039
+Class,Subclass,Name,Value,Unit
+Calibration,Vcell Offset,Vcell Offset,5,mV
+Calibration,Temperature,Internal Temp Offset,1.5,°C
+Settings,Configuration,DA Configuration,0x05,bitfield
+Protections,CUV,Threshold,51,50.6mV step
+Protections,COV,Threshold,82,50.6mV step
+Protections,OCC,Delay,6,3.3ms step
